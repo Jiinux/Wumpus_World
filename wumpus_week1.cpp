@@ -1,9 +1,3 @@
-//  CS456 - Wumpus World Explorer  |  Week 2 (Environment Design)
-//  Compile:  g++ -std=c++17 -o wumpus wumpus_week1.cpp
-//  Run game: ./wumpus          (random world)
-//            ./wumpus 42       (world from seed 42)
-//  Run tests: ./wumpus test
-
 #include <iostream>
 #include <vector>
 #include <string>
@@ -29,7 +23,7 @@ struct Percept {
 };
 
 
-//  Jehad Tarek Awad -  THE ENVIRONMENT  (class World)
+//  A -  THE ENVIRONMENT  (class World)
 //  Grid, pits, wumpus, gold, percepts, moving, score,
 //  and a BFS check that the gold can be reached safely.
 
@@ -163,7 +157,7 @@ private:
 };
 
 
-//  Moness Nourddin Algmati  -  KNOWLEDGE BASE + AGENT SKELETON
+//  B  -  KNOWLEDGE BASE + AGENT SKELETON
 //  Symbols (P_x_y, W_x_y, B_x_y, S_x_y), the physics rules in
 //  propositional logic, and telling the KB what the agent senses.
 //  (Week 2 will add Model Checking / Resolution on top of this.)
