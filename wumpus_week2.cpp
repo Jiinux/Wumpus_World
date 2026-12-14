@@ -8,7 +8,7 @@
 using namespace std;
 
 
-//  SHARED TYPES  (write together - 10 minutes)
+// SHARED TYPES  (write together - 10 minutes)
 
 enum class Dir { Up, Down, Left, Right };
 
@@ -23,7 +23,7 @@ struct Percept {
 };
 
 
-//  A -  THE ENVIRONMENT  (class World)
+//  Jehad Awad -  THE ENVIRONMENT  (class World)
 //  Grid, pits, wumpus, gold, percepts, moving, score,
 //  and a BFS check that the gold can be reached safely.
 
@@ -31,7 +31,7 @@ class World {
 public:
     static const int N = 4;
 
-    // -------- build a random world that is guaranteed solvable --------
+    // build a random world that is guaranteed solvable 
     void generate(unsigned seed) {
         mt19937 rng(seed);
         uniform_real_distribution<double> prob(0.0, 1.0);
@@ -48,7 +48,7 @@ public:
         } while (!goldReachable());
     }
 
-    // -------- the fixed example world from the AIMA book (for tests) --------
+    // the fixed example world from the AIMA book (for tests) 
     void loadFixed() {
         reset();
         pit[3][1] = pit[3][3] = pit[4][4] = true;
@@ -56,7 +56,7 @@ public:
         gold = {2, 3};
     }
 
-    // -------- what the agent feels at square p --------
+    // what the agent feels at square p 
     Percept perceptAt(Pos p) const {
         Percept r;
         for (const Pos& n : neighbors(p)) {
@@ -67,7 +67,7 @@ public:
         return r;
     }
 
-    // -------- one move: returns the new percept --------
+    // one move: returns the new percept 
     Percept step(Dir d) {
         Pos n = agent;
         if (d == Dir::Up) n.y++;
@@ -106,7 +106,7 @@ public:
         return v;
     }
 
-    // -------- debug picture (shows everything) --------
+    // debug picture (shows everything)
     void print() const {
         cout << "\n  (A=agent P=pit W=wumpus G=gold)\n";
         for (int y = N; y >= 1; y--) {
@@ -157,7 +157,7 @@ private:
 };
 
 
-//  B  -  KNOWLEDGE BASE + AGENT SKELETON
+//  Moness Algmati  -  KNOWLEDGE BASE + AGENT SKELETON
 //  Symbols (P_x_y, W_x_y, B_x_y, S_x_y), the physics rules in
 //  propositional logic, and telling the KB what the agent senses.
 //  (Week 2 will add Model Checking / Resolution on top of this.)

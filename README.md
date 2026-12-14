@@ -66,8 +66,8 @@ Map legend: `A` agent, `P` pit, `W` Wumpus, `G` gold, `.` empty.
 
 | Task | Responsible |
 |---|---|
-| `World` class (grid, percepts, movement, scoring, BFS check) | Student A |
-| `KnowledgeBase` class (rules, facts) and `Agent` skeleton | Student B |
+| `World` class (grid, percepts, movement, scoring, BFS check) | Jehad Awad |
+| `KnowledgeBase` class (rules, facts) and `Agent` skeleton | Moness Algmati |
 | Shared types and tests | Both |
 
 ## References
