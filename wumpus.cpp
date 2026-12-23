@@ -1,3 +1,4 @@
+#include <iostream>
 #include <vector>
 #include <string>
 #include <queue>
@@ -609,7 +610,8 @@ public:
 
 
 //  TESTS  (both students)
-// static int failed = 0;
+
+    static int failed = 0;
 
 void check(bool cond, const string& name) {
     cout << (cond ? "[PASS] " : "[FAIL] ") << name << "\n";
