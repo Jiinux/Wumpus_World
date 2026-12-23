@@ -29,7 +29,7 @@ Results on 200 random worlds (`./wumpus bench 200`):
 Both methods make identical decisions. Model Checking enumerated 15,659 models while Resolution made 43,268 resolution steps for the same decisions.
 
 Planned:
-- Week 16: Final experiments, final report, presentation
+- Week 16: Final report, presentation
 
 ## Project Structure
 
